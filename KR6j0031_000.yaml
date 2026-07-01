@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0031/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛峰樓閣一切瑜伽瑜祇經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0867.xml
+    old_id: T18n0867
+hash: sha256:2013139b053d23b5699b3ae2949e59bc903176826e71074faa0059e9c093e234

@@ -1,0 +1,184 @@
+canonical_identifier: bkk:krp/KR6j0031/v1
+canonical_location: https://kanripo.org/bkk/KR6j0031/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛峰樓閣一切瑜伽瑜祇經
+  identifiers:
+    alt_id:
+    - T18n0867
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0867.xml
+    old_id: T18n0867
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 乙
+  label: 乙
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0031_000.yaml, hash: 'sha256:2013139b053d23b5699b3ae2949e59bc903176826e71074faa0059e9c093e234'}
+  - {seq: 1, filename: KR6j0031_001.yaml, hash: 'sha256:b0408681becb0eb09d16080491fff8109740348d0fb92175e38f3de7bd93fe11'}
+  - {seq: 2, filename: KR6j0031_002.yaml, hash: 'sha256:7da1b9afd55fa03857c971a071a94c6cc370268c2c2c4e677cee4af6722095d5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0031_001.markers.yaml, hash: 'sha256:bdfef5fb709fd4d2dda6e741b6e30c90373f01555544e3626af7848cfb0f5523'}
+  - {seq: 2, role: markers, filename: assets/KR6j0031_002.markers.yaml, hash: 'sha256:4688d6360e06b0fa1c2ec69d5dad18a4d4715bb38ea77e9d1520815e114947e8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5424
+  label: '金剛峯樓閣一切瑜伽瑜祇經卷
+
+    上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-2
+    span:
+    - body
+    - 1647
+    - 1647
+  label: 2 一切如來金剛最勝王義利堅固染愛王心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-3
+    span:
+    - body
+    - 2074
+    - 2074
+  label: 3 攝一切如來大阿闍梨位品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-4
+    span:
+    - body
+    - 2342
+    - 2342
+  label: 4 金剛薩埵冒地心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-5
+    span:
+    - body
+    - 2598
+    - 2598
+  label: 5 愛染王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-6
+    span:
+    - body
+    - 3359
+    - 3359
+  label: 6 一切佛頂最上遍照王勝義難摧摧邪一切處瑜伽四行攝法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-7
+    span:
+    - body
+    - 3744
+    - 3744
+  label: 7 一切如來大勝金剛心瑜伽成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0031_T_001-mulu-8
+    span:
+    - body
+    - 4265
+    - 4265
+  label: 8 一切如來大勝金剛頂最勝真實大三昧耶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0031_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7902
+  label: '金剛峯樓閣一切瑜伽瑜祇經卷
+
+    下'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0031_T_002-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 9 金剛吉祥大成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0031_T_002-mulu-2
+    span:
+    - body
+    - 3520
+    - 3520
+  label: 10 一切如來內護摩金剛軌儀品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0031_T_002-mulu-3
+    span:
+    - body
+    - 5258
+    - 5258
+  label: 11 金剛薩埵菩提心內作業灌頂悉地品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0031_T_002-mulu-4
+    span:
+    - body
+    - 6788
+    - 6788
+  label: 12 大金剛焰口降伏一切魔怨品
+  type: mulu
+  level: 1
+hash: sha256:4aa99d20b7bf1bb6c4f386f49d4a3193410374cc773aa94f9b22d5ec79383f55
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
