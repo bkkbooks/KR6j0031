@@ -28,11 +28,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0031_000.yaml, hash: 'sha256:2013139b053d23b5699b3ae2949e59bc903176826e71074faa0059e9c093e234'}
-  - {seq: 1, filename: KR6j0031_001.yaml, hash: 'sha256:b0408681becb0eb09d16080491fff8109740348d0fb92175e38f3de7bd93fe11'}
-  - {seq: 2, filename: KR6j0031_002.yaml, hash: 'sha256:7da1b9afd55fa03857c971a071a94c6cc370268c2c2c4e677cee4af6722095d5'}
+  - {seq: 1, filename: KR6j0031_001.yaml, hash: 'sha256:8882174cf5ebe7bd041d5404dac18575cc8fc28fc8859e810a4f97ce012502ed'}
+  - {seq: 2, filename: KR6j0031_002.yaml, hash: 'sha256:ba39b2fa5e777c3c37de3c8ab36702b25b0a70a4361a020fb0f4c3f657e33c5f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0031_001.markers.yaml, hash: 'sha256:bdfef5fb709fd4d2dda6e741b6e30c90373f01555544e3626af7848cfb0f5523'}
-  - {seq: 2, role: markers, filename: assets/KR6j0031_002.markers.yaml, hash: 'sha256:4688d6360e06b0fa1c2ec69d5dad18a4d4715bb38ea77e9d1520815e114947e8'}
+  - {seq: 0, role: markers, filename: assets/KR6j0031_000.markers.yaml, hash: 'sha256:9e9192f37aaa7916804348e37196602b2291e89e75da0130e0ea9887679bebf4'}
+  - {seq: 1, role: markers, filename: assets/KR6j0031_001.markers.yaml, hash: 'sha256:220ba550b715597eb6cb7b3c05657583e76dc7058a7e076875c8e88b262ecb99'}
+  - {seq: 2, role: markers, filename: assets/KR6j0031_002.markers.yaml, hash: 'sha256:74aaa7cc967d03c489b3db01b1f1438b885619cd148c2569acd7aa327edf8e25'}
 table_of_contents:
 - ref:
     seq: 1
@@ -178,7 +179,4 @@ table_of_contents:
   label: 12 大金剛焰口降伏一切魔怨品
   type: mulu
   level: 1
-hash: sha256:4aa99d20b7bf1bb6c4f386f49d4a3193410374cc773aa94f9b22d5ec79383f55
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2ef353fcafb409776cdd744ce6899b053a8d25ec4097da5d4b7cec5da8290e24
